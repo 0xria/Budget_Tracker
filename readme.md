@@ -1,0 +1,2 @@
+- Features: Track income/expenses, show balance, file save/load
+- Cybersecurity twist: Input validation, think about secure data logging
